@@ -156,3 +156,9 @@ python -m pytest -q
 ## Author
 
 Developed as an AI internship technical assessment project.
+
+## AI Assistance Disclosure
+
+AI tools were used during the development of this project for coding guidance, debugging assistance, implementation suggestions, and documentation support.
+
+The project was reviewed and tested by the developer, who is responsible for understanding and explaining the implementation and its functionality.
