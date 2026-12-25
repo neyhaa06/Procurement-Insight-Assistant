@@ -71,12 +71,13 @@ Data preparation includes handling malformed CSV rows, validating numeric values
 
 ## Installation and Setup
 
+## Installation and Setup
+
 ### 1. Clone the repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Procurement_Insight_Assistant
-```
+git clone https://github.com/neyhaa06/Procurement-Insight-Assistant.git
+
+cd Procurement-Insight-Assistant
 
 ### 2. Create a virtual environment
 
@@ -104,6 +105,7 @@ Create a `.env` file in the project root:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 Use your own Gemini API key. Never upload your actual `.env` file to GitHub.
